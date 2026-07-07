@@ -23,4 +23,23 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  overscroll-behavior-y: none; /* Prevent pull-to-refresh on mobile */
+}
+
+/* html5-qrcode UI overrides */
+#reader {
+  border: none !important;
+}
+#reader__dashboard_section_csr button {
+  background-color: #4f46e5 !important; /* indigo-600 */
+  color: white !important;
+  border: none !important;
+  padding: 8px 16px !important;
+  border-radius: 6px !important;
+  margin-top: 10px;
+  cursor: pointer;
+}
+#reader__dashboard_section_swaplink {
+  color: #4f46e5 !important;
+  text-decoration: none !important;
 }
